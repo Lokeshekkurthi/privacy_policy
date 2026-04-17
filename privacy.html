@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - UroBPHAssist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --glass: rgba(30, 41, 59, 0.7);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Background Glows */
+        .glow {
+            position: fixed;
+            width: 40vw;
+            height: 40vw;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(14, 165, 233, 0.15) 0%, rgba(14, 165, 233, 0) 70%);
+            z-index: -1;
+            filter: blur(60px);
+        }
+        .glow-1 { top: -10vw; right: -10vw; }
+        .glow-2 { bottom: -10vw; left: -10vw; }
+
+        header {
+            padding: 4rem 2rem;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(15, 23, 42, 1), rgba(15, 23, 42, 0));
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem 6rem;
+        }
+
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: block;
+            width: 4px;
+            height: 24px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+        }
+
+        .btn-home {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-home:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .glass-card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <header>
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last Updated: April 17, 2026</p>
+    </header>
+
+    <main class="container">
+        <div class="glass-card">
+            <h2>Introduction</h2>
+            <p>Welcome to <strong>UroBPHAssist</strong>. We are committed to protecting your personal information and your right to privacy. This Privacy Policy applies to all information collected through our mobile application and related services.</p>
+
+            <h2>Information We Collect</h2>
+            <p>We collect personal information that you voluntarily provide to us when you register on the app or use its features. This includes:</p>
+            <ul>
+                <li><strong>Account Data:</strong> Name, email address, username, and encrypted password.</li>
+                <li><strong>Patient Data:</strong> Medical record numbers (MRN), age, clinical scores (IPSS), lab results, and imaging data entered for clinical decision support.</li>
+                <li><strong>Usage Data:</strong> Information about how you interact with the application.</li>
+            </ul>
+
+            <h2>How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Facilitate account creation and logon process.</li>
+                <li>Provide clinical decision support and patient management features.</li>
+                <li>Synchronize data between your devices and our secure servers.</li>
+                <li>Improve our application's performance and user experience.</li>
+            </ul>
+
+            <h2>Data Protection & Security</h2>
+            <p>We implement a variety of security measures to maintain the safety of your personal information. All medical data is handled according to healthcare industry standards (including HIPAA-inspired security protocols). Data is encrypted at rest and during transit.</p>
+
+            <h2>Data Sharing</h2>
+            <p>We do NOT sell, trade, or otherwise transfer your personal or patient data to outside parties. Data is only accessible to authorized users (clinicians) who have created the records.</p>
+
+            <h2>Your Rights</h2>
+            <p>You have the right to access, rectify, or delete your personal data. You can manage your profile settings within the app or use our dedicated data deletion request page.</p>
+
+            <h2>Contact Us</h2>
+            <p>If you have questions or comments about this policy, you may contact us at:</p>
+            <p style="color: var(--primary);">support@urobphassist.com</p>
+
+            <div style="text-align: center;">
+                <a href="index.html" class="btn-home">Back to Home</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UroBPHAssist. All rights reserved.</p>
+    </footer>
+</body>
+</html>
